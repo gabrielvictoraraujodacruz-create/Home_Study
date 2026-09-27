@@ -1,9 +1,9 @@
-Aqui é meu repositório para viajar nas ideias dos estudos .
+# 📚 Home Study
 
-Sinta-se à vontade para explorar os códigos, ler as documentações e acompanhar meu progresso ao longo do semestre.
-O objetivo aqui é o aprendizado mútuo e a transparência.
+Meus estudos de casa, fora da faculdade.
 
-Não copie as atividades para entrega. 
-O plágio prejudica o seu aprendizado e pode acarretar penalidades acadêmicas para ambos.
+Aqui é onde eu testo as ideias que vão surgindo: linguagens novas, ferramentas, bancos de dados e agentes de IA. O conteúdo fica **privado** porque é rascunho e experimento, mas os estudos que viram algo mais redondo ganham repositório próprio, tipo o [Estudos MongoDB](https://github.com/gabrielvictoraraujodacruz-create/Estudos_MongoDB).
 
-Dito isso tentarei colocar o máximo de conteudo aqui para nos ajudar no apredizado.
+🌱 Estudando agora: MongoDB, MySQL, algoritmos em C e agentes de IA.
+
+📌 Projetos públicos no meu [perfil](https://github.com/gabrielvictoraraujodacruz-create).
